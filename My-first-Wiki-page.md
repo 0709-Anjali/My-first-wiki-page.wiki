@@ -49,5 +49,9 @@ animal movie video
 </a>
 
 
+<img src =https://github.com/0709-Anjali/My-first-wiki-page/assets/155995291/bfb5ce92-204c-4ee9-8e44-300a53770475 width="400" 
+     height="500" />
+
+
 
 
